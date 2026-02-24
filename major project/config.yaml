@@ -1,0 +1,14 @@
+credentials:
+  usernames:
+    jsmith:
+      email: jsmith@example.com
+      name: John Smith
+      password: "12345678"  # Plaintext password (will be hashed automatically by register_user)
+
+cookie:
+  expiry_days: 30
+  key: some_signature_key  # Must be a strong, random key
+  name: streamlit_app_cookie
+
+preauthorized:
+  - foo@example.com

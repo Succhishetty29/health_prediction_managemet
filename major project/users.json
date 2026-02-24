@@ -1,0 +1,10 @@
+{
+    "such": {
+        "name": "suchithra",
+        "password": "$pbkdf2-sha256$29000$X8sZg5ASAsB4b42RUkqJ8Q$G2bk1N/d1sJZkje6Krui43GW4906YIh4o2mIUpFFLFw"
+    },
+    "admin": {
+        "name": "admin",
+        "password": "$pbkdf2-sha256$29000$.Z8zJgQgpDSGcO6dk3LO2Q$xgGMLJkFWVSCqnemaAVDrJZmplqbuqf7r6wIfZr2SYk"
+    }
+}

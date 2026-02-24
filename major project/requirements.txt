@@ -1,0 +1,6 @@
+streamlit
+passlib
+streamlit-option-menu
+pandas
+matplotlib
+mysql-connector-python
